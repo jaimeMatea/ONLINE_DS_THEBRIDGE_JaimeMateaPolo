@@ -31,7 +31,6 @@ def api_all():
     return jsonify(books)
 
 
-
 @app.route('/api/v1/resources/book', methods=['GET'])
 def api_id():
 
@@ -41,7 +40,6 @@ def api_id():
         return "Error: No id field provided. Please specify an id."
 
     results = []
-
 
     for book in books:
         if book['id'] == id:
@@ -72,7 +70,4 @@ def post_book():
     return data
 
 
-
 app.run()
-
-
